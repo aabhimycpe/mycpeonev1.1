@@ -1,0 +1,1 @@
+{"version":3,"file":"submitQuizInput.d.ts","sourceRoot":"","sources":["../../../src/generated/types/submitQuizInput.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,oBAAoB,CAAC;AAE3D,MAAM,WAAW,eAAe;IAC9B,2GAA2G;IAC3G,OAAO,EAAE,CAAC,MAAM,GAAG,IAAI,CAAC,EAAE,CAAC;IAC3B,+GAA+G;IAC/G,SAAS,CAAC,EAAE,gBAAgB,EAAE,CAAC;CAChC"}
